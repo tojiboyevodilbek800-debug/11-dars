@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.one-div{
+   width: 150px;
+   height: 150px;
+   background: green;
+   position: absolute;
+   bottom: 50%;
+   left: 50%;
+   z-index: -1;
+   color: white;
+}
+.two-div{
+     width: 150px;
+   height: 150px;
+   background: yellow;
+   position: absolute;
+   bottom: 45%;
+   left: 45%;
+   z-index: -2;
+}
+.three-div{
+    width: 150px;
+   height: 150px;
+   background: red;
+   position: absolute;
+   bottom: 40%;
+   left: 40%;
+   z-index: -3;
+}
+.four-div{
+    width: 150px;
+   height: 150px;
+   background: blue;
+   position: absolute;
+   bottom: 35%;
+   left: 35%;
+   z-index: -4;
+}
